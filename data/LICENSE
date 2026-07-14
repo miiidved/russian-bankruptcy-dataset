@@ -1,0 +1,24 @@
+The dataset in this directory (data/raw/ and data/processed/) is licensed
+under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+https://creativecommons.org/licenses/by/4.0/
+
+This dataset is a derivative work of the Russian Financial Statements
+Database (RFSD), also licensed under CC BY 4.0:
+https://huggingface.co/datasets/irlspbru/RFSD
+
+Attribution requirements when reusing this dataset:
+1. Cite the RFSD (see README.md "Citation" section for the BibTeX entry).
+2. Reference this repository.
+
+The feature design (21 financial ratios computed for 3 years prior to
+evaluation) follows Zoricak, M., Gnip, P., Drotar, P., & Gazda, V. (2020),
+Economic Modelling, 84, 165-176, doi:10.1016/j.econmod.2019.04.003, and its
+companion data descriptor Drotar, P., Gnip, P., Zoricak, M., & Gazda, V.
+(2019), Data in Brief, 25, 104360, doi:10.1016/j.dib.2019.104360 (both CC BY
+4.0). No data from those publications is included here — only the
+methodology for feature construction was reused.
+
+Bankruptcy labels were added manually by the author based on public records
+from the Unified Federal Register of Bankruptcy Information (EFRSB),
+https://bankrot.fedresurs.ru/.

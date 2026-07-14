@@ -1,0 +1,64 @@
+column,ratio_code,period,period_label,category,description
+V1,TAT,R-1,2023,Activity,Total Asset Turnover = Sales / Total Assets
+V2,ATD,R-1,2023,Activity,Asset Turnover Days = 365 * Total Assets / Sales
+V3,DTR,R-1,2023,Activity,Days of Trade Receivables = 365 * Receivables / Sales
+V4,ITD,R-1,2023,Activity,Inventory Turnover Days = 365 * Inventory / COGS
+V5,L1,R-1,2023,Liquidity,Cash Ratio = Cash / Short-term Liabilities
+V6,L2,R-1,2023,Liquidity,Quick Ratio = (Cash + Receivables + Other Current Assets) / Short-term Liabilities
+V7,L3,R-1,2023,Liquidity,Current Ratio = (Cash + Receivables + Other Current Assets + Inventory) / Short-term Liabilities
+V8,ROA,R-1,2023,Profitability,Return on Assets = Net Profit / Total Assets * 100
+V9,ROE,R-1,2023,Profitability,Return on Equity = Net Profit / Equity * 100
+V10,ROS,R-1,2023,Profitability,Return on Sales = Operating Profit / Sales * 100
+V11,ROI,R-1,2023,Profitability,Return on Investment = Net Profit / (Total Assets - Short-term Liabilities) * 100
+V12,LRR,R-1,2023,Profitability,Labor Remuneration Ratio - unavailable under RAS reporting (NaN)
+V13,WAR,R-1,2023,Profitability,Wage-to-Assets Ratio - unavailable under RAS reporting (NaN)
+V14,LP,R-1,2023,Profitability,Labor Productivity = Added Value / Number of Employees
+V15,DA,R-1,2023,Solvency,Debt to Assets = Total Liabilities / Total Assets * 100
+V16,DE,R-1,2023,Solvency,Debt to Equity = Total Liabilities / Equity * 100
+V17,FL,R-1,2023,Solvency,Financial Leverage = Total Assets / Equity
+V18,DIR,R-1,2023,Solvency,Debt to Income Ratio = Total Assets / Total Liabilities
+V19,DCR,R-1,2023,Solvency,Debt Coverage Ratio = Net Profit / Interest Paid
+V20,ACR,R-1,2023,Solvency,Asset Coverage Ratio = Total Assets / Fixed Assets
+V21,BL,R-1,2023,Solvency,Bank Loans Ratio = Bank Loans / Total Liabilities * 100
+V22,TAT,R-2,2022,Activity,same ratio as V1, evaluation year t-2
+V23,ATD,R-2,2022,Activity,same ratio as V2
+V24,DTR,R-2,2022,Activity,same ratio as V3
+V25,ITD,R-2,2022,Activity,same ratio as V4
+V26,L1,R-2,2022,Liquidity,same ratio as V5
+V27,L2,R-2,2022,Liquidity,same ratio as V6
+V28,L3,R-2,2022,Liquidity,same ratio as V7
+V29,ROA,R-2,2022,Profitability,same ratio as V8
+V30,ROE,R-2,2022,Profitability,same ratio as V9
+V31,ROS,R-2,2022,Profitability,same ratio as V10
+V32,ROI,R-2,2022,Profitability,same ratio as V11
+V33,LRR,R-2,2022,Profitability,same ratio as V12 (NaN)
+V34,WAR,R-2,2022,Profitability,same ratio as V13 (NaN)
+V35,LP,R-2,2022,Profitability,same ratio as V14
+V36,DA,R-2,2022,Solvency,same ratio as V15
+V37,DE,R-2,2022,Solvency,same ratio as V16
+V38,FL,R-2,2022,Solvency,same ratio as V17
+V39,DIR,R-2,2022,Solvency,same ratio as V18
+V40,DCR,R-2,2022,Solvency,same ratio as V19
+V41,ACR,R-2,2022,Solvency,same ratio as V20
+V42,BL,R-2,2022,Solvency,same ratio as V21
+V43,TAT,R-3,2021,Activity,same ratio as V1, evaluation year t-3
+V44,ATD,R-3,2021,Activity,same ratio as V2
+V45,DTR,R-3,2021,Activity,same ratio as V3
+V46,ITD,R-3,2021,Activity,same ratio as V4
+V47,L1,R-3,2021,Liquidity,same ratio as V5
+V48,L2,R-3,2021,Liquidity,same ratio as V6
+V49,L3,R-3,2021,Liquidity,same ratio as V7
+V50,ROA,R-3,2021,Profitability,same ratio as V8
+V51,ROE,R-3,2021,Profitability,same ratio as V9
+V52,ROS,R-3,2021,Profitability,same ratio as V10
+V53,ROI,R-3,2021,Profitability,same ratio as V11
+V54,LRR,R-3,2021,Profitability,same ratio as V12 (NaN)
+V55,WAR,R-3,2021,Profitability,same ratio as V13 (NaN)
+V56,LP,R-3,2021,Profitability,same ratio as V14
+V57,DA,R-3,2021,Solvency,same ratio as V15
+V58,DE,R-3,2021,Solvency,same ratio as V16
+V59,FL,R-3,2021,Solvency,same ratio as V17
+V60,DIR,R-3,2021,Solvency,same ratio as V18
+V61,DCR,R-3,2021,Solvency,same ratio as V19
+V62,ACR,R-3,2021,Solvency,same ratio as V20
+V63,BL,R-3,2021,Solvency,same ratio as V21

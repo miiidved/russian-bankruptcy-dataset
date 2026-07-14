@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below, and also cite the RFSD and the Zoricak et al. feature-design papers referenced in README.md."
+title: "Russian enterprises Bankruptcy Dataset"
+authors:
+  - family-names: "Kharitonova"
+    given-names: "Milana"
+date-released: 2026-07-14
+license: "CC-BY-4.0"
+repository-code: "https://github.com/miiidved/russian-bankruptcy-dataset.git"
+keywords:
+  - bankruptcy prediction
+  - machine learning
+  - imbalanced classification
+  - Russia
+  - financial ratios
